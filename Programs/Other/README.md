@@ -20,6 +20,15 @@ I would like to revisit the code in `blinken.s` to see if it can be made to be a
 ### `dungeon_dice.s`
 This little dice program came from [*COMPUTE!* magazine, (June, 1981)](https://archive.org/details/1981-06-compute-magazine). It will roll a 4, 6, 8, 10, 20 and 100-sided die when you press the 0, 1, 2, 3, 4 or 5 button. (Internally it uses *127 modulo n-sides*. This makes it **not** very fair for the dice that are not evenly divisible into 128.)
 
+### `slots.s`
+Inspired by Jim Butterfield's BANDIT, I wondered what it would be like if the reels of the slot machine sort of scrolled the symbols off and onto the LED displays. I also added 4 symbols so there are a few more ways to win (and to lose). The house definitely has a slight edge.
+
+Details of the winning scores and the odds are in comments in the source file. Vibe-coded.
+
+A video of the game play: 
+
+[![Video Title](https://img.youtube.com/vi/4IPB23Q4Z-E/0.jpg)](https://www.youtube.com/watch?v=4IPB23Q4Z-E)
+
 ### `wave.s`
 I had seen this cute little program on various YouTube videos demonstrated as a kind of “Hello World”. When I tracked the code down, it seemed like a nice little addition to this collection. It really is a small program to test your **KIM-1** emulator/clone/original out with.
 
